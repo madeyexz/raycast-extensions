@@ -6,6 +6,7 @@ Query World Time was slow because it asked [TimeAPI](https://www.timeapi.io) for
 
 - The timezone list comes from `Intl.supportedValuesOf("timeZone")`, and times come from `Intl.DateTimeFormat`. Query World Time and the menu bar make no network requests now. Query IP Time still uses TimeAPI and ip-api, because it needs them.
 - Every timezone row shows its current time, not only the selected row. Selecting a row shows its details at once.
+- The List detail panel shows the same digital clock card as the starred Grid cards (light by day, dark at night) instead of the hour-hand icon.
 - Starring a timezone no longer calls TimeAPI, so it cannot fail.
 - `Intl` still returns some old CLDR names, such as `Asia/Calcutta` and `Europe/Kiev`. A small map shows the current IANA names (`Asia/Kolkata`, `Europe/Kyiv`) that TimeAPI used, and `UTC` stays in the list.
 - I removed the TimeAPI calls, constants, and types that only these features used.

@@ -17,13 +17,36 @@ This update cleans up city search in Query World Time and replaces the white clo
 
 Demo video: [world-clock-search-demo-v2.mp4](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/world-clock-search-demo-v2.mp4?raw=true)
 
-| Search `taipei` | Search `milan` | Search `utc` (no city matches) |
-| --- | --- | --- |
-| ![taipei](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/search-taipei.png?raw=true) | ![milan](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/search-milan.png?raw=true) | ![utc](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/search-utc.png?raw=true) |
+Before is the current Store version (main at bfae1e2123); after is this PR. Each pair uses the same window, theme and search.
+
+**`taipei`: Taipei no longer appears twice.** Before, `Asia/Taipei` showed again under Other and was selected.
+
+| Before | After |
+| --- | --- |
+| ![Before: Cities plus Other with Asia/Taipei selected](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/before-taipei-light.png?raw=true) | ![After: Cities only, Taipei selected](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/after-taipei-light.png?raw=true) |
+
+**While typing: the top city is selected from the start.** Before, `Asia/Taipei` showed and was selected first, then Cities loaded above it.
+
+| Before | After |
+| --- | --- |
+| ![Before: only Other with Asia/Taipei selected while typing](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/before-typing.png?raw=true) | ![After: Cities with Taipei selected while typing](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/after-typing.png?raw=true) |
+
+**`milan`: the country instead of the region, and the new clock panel in light mode.**
+
+| Before | After |
+| --- | --- |
+| ![Before: Milan Lombardia with a white clock card](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/before-milan-light.png?raw=true) | ![After: Milan Italy with large time and 24-hour bar](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/after-milan-light.png?raw=true) |
+
+**Dark mode: the clock panel follows the theme.**
+
+| Before | After |
+| --- | --- |
+| ![Before: dark clock card in dark mode](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/before-taipei-dark.png?raw=true) | ![After: themed time and bar in dark mode](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/after-taipei-dark.png?raw=true) |
+
+**A city where it is already tomorrow (light and dark):**
 
 | Light | Dark |
 | --- | --- |
-| ![Taipei light](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/taipei-light.png?raw=true) | ![Taipei dark](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/taipei-dark.png?raw=true) |
 | ![Auckland light](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/auckland-light.png?raw=true) | ![Auckland dark](https://github.com/madeyexz/raycast-extensions/blob/world-clock-search-cleanup-media/auckland-dark.png?raw=true) |
 
 ## Checklist
